@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="1dp">
+
+    <LinearLayout
+        android:id="@+id/layoutAlertCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#ffebee">
+
+        <TextView
+            android:id="@+id/textviewAlertTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Overvoltage: ESP32"
+            android:textStyle="bold"
+            android:textColor="#c62828"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/textviewAlertDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Supply voltage is too high. Stepping down is required to avoid silicon damage."
+            android:textColor="#444444"
+            android:textSize="12sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Advanced Math Equation Box -->
+        <LinearLayout
+            android:id="@+id/layoutMathBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#272822"
+            android:padding="8dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Advanced Calculation Engine:"
+                android:textColor="#f92672"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:id="@+id/textviewMathFormula"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R = (V_in - V_f) / I_f = (9.0 - 2.0) / 0.02 = 350 ohm"
+                android:textColor="#a6e22e"
+                android:textSize="11sp"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

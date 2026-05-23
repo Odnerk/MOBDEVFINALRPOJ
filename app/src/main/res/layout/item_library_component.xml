@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="6dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#ffffff">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:id="@+id/textviewCompName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="ESP32 DevKit"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#002a4e" />
+
+            <TextView
+                android:id="@+id/textviewCompCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MICROCONTROLLER"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#be1e2d"
+                android:background="#fce4ec"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:paddingTop="2dp"
+                android:paddingBottom="2dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textviewCompDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3.3V dual-core Wi-Fi &amp; Bluetooth microcontroller. Sensitive to overvoltage."
+            android:textSize="12sp"
+            android:textColor="#555555"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#f5f5f5"
+            android:padding="8dp"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MIN VOLT"
+                    android:textSize="9sp"
+                    android:textColor="#777777" />
+                <TextView
+                    android:id="@+id/textviewMinVolt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3.0V"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="24dp"
+                android:background="#dddddd" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MAX VOLT"
+                    android:textSize="9sp"
+                    android:textColor="#777777" />
+                <TextView
+                    android:id="@+id/textviewMaxVolt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3.6V"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="1dp"
+                android:layout_height="24dp"
+                android:background="#dddddd" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TYP CURRENT"
+                    android:textSize="9sp"
+                    android:textColor="#777777" />
+                <TextView
+                    android:id="@+id/textviewTypCurrent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="240mA"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/buttonAddToProject"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add to Active Board"
+                android:textSize="12sp"
+                android:backgroundTint="#002a4e"
+                android:textColor="#ffffff"
+                android:insetTop="0dp"
+                android:insetBottom="0dp" />
+
+            <ImageButton
+                android:id="@+id/buttonDeleteCustom"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:background="?android:attr/selectableItemBackground"
+                android:src="@android:drawable/ic_menu_delete"
+                android:tint="#be1e2d"
+                android:visibility="gone"
+                android:contentDescription="Delete Custom Component" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
